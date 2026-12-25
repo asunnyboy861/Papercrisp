@@ -206,7 +206,7 @@
     if (year) { year.textContent = new Date().getFullYear(); }
     var btn = document.getElementById('download-btn');
     var btnText = document.getElementById('btn-text');
-    if (btn && btn.href && btn.href.indexOf('6852082617') !== -1) {
+    if (btn && btn.href && btn.href.indexOf('[APP_STORE_ID]') !== -1) {
       btn.href = '#';
       btn.onclick = function (e) {
         e.preventDefault();
