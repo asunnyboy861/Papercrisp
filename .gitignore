@@ -1,0 +1,17 @@
+.env
+.env.*
+keytext*.md
+keytext_inventory.md
+COMPETITOR_REPORT.md
+app_audit*.md
+GLMProxySecret.txt
+GLMSecret.txt
+Secrets.plist
+*.p8
+*.pem
+*.mobileprovision
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
+*.xcuserstate

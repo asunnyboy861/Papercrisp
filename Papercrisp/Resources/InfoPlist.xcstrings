@@ -1,0 +1,112 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSCameraUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp verwendet die Kamera zum Scannen von Dokumenten. Seiten bleiben auf deinem Gerät, es sei denn, du startest eine Cloud-KI-Aktion."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp uses the camera to scan documents. Pages stay on your device unless you choose a cloud AI action."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp usa la cámara para escanear documentos. Las páginas permanecen en tu dispositivo a menos que actives una acción de IA en la nube."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp utilise l'appareil photo pour numériser des documents. Les pages restent sur votre appareil, sauf si vous lancez une action d'IA cloud."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp は書類のスキャンにカメラを使用します。クラウド AI を実行しない限り、ページは端末内に保存されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp은 문서 스캔에 카메라를 사용합니다. 클라우드 AI 작업을 선택하지 않는 한 페이지는 기기에 저장됩니다."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Papercrisp usa a câmera para digitalizar documentos. As páginas ficam no seu dispositivo, a menos que você execute uma ação de IA na nuvem."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp 使用相机扫描文档。除非你主动使用云端 AI 功能，否则页面仅保存在本设备。"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp ermöglicht das Importieren von Dokumentfotos. Fotos werden auf deinem Gerät verarbeitet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp lets you import document photos. Photos are processed on your device."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp te permite importar fotos de documentos. Las fotos se procesan en tu dispositivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp vous permet d'importer des photos de documents. Les photos sont traitées sur votre appareil."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp では書類の写真を読み込めます。写真は端末内で処理されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp에서 문서 사진을 가져올 수 있습니다. 사진은 기기에서 처리됩니다."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Papercrisp permite importar fotos de documentos. As fotos são processadas no seu dispositivo."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papercrisp 允许你导入文档照片。照片仅在本设备上处理。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Papercrisp — Privacy Policy</title>
+<style>
+  :root { --ink:#0E1116; --muted:#5B6470; --paper:#FAF9F6; --surface:#FFFFFF; --cobalt:#2563EB; --hairline:rgba(14,17,22,.08); }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--paper); line-height:1.65; }
+  a { color:var(--cobalt); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:820px; margin:0 auto; padding:0 22px 56px; }
+  header { padding:22px 0; display:flex; align-items:center; justify-content:space-between; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--ink); }
+  .brand-mark { width:32px; height:32px; border-radius:8px; background:var(--cobalt); color:#fff; display:grid; place-items:center; font-weight:800; }
+  .back { font-size:14px; font-weight:600; }
+  h1 { font-size:clamp(32px,5vw,44px); letter-spacing:-.035em; margin:26px 0 6px; }
+  .updated { color:var(--muted); font-size:14px; margin-bottom:24px; }
+  .summary { background:var(--surface); border:1px solid var(--hairline); border-radius:18px; padding:20px 22px; margin:0 0 26px; }
+  .summary strong { color:var(--ink); }
+  h2 { font-size:21px; letter-spacing:-.02em; margin:32px 0 8px; }
+  h3 { font-size:17px; margin:22px 0 6px; }
+  p, li { color:#27303b; font-size:16px; }
+  ul { padding-left:20px; margin:8px 0; }
+  li { margin-bottom:7px; }
+  .contact { background:var(--surface); border:1px solid var(--hairline); border-radius:18px; padding:18px 20px; margin-top:30px; }
+  footer { color:var(--muted); font-size:13px; margin-top:30px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html"><span class="brand-mark">P</span>Papercrisp</a>
+    <a class="back" href="index.html">← Back to Papercrisp</a>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: December 25, 2026</div>
+
+  <div class="summary">
+    <strong>The short version:</strong> Papercrisp has no account, no ads, no analytics, and no tracking. Your scans stay on your device. Cloud AI runs only when you explicitly tap a cloud action. If you submit the optional Contact Support form, your name, email, and message are sent to us solely to respond to your feedback.
+  </div>
+
+  <h2>1. Information We Do Not Collect</h2>
+  <ul>
+    <li>We do not require an account, sign-in, phone number, or contact list.</li>
+    <li>We do not include advertising SDKs, analytics SDKs, or third-party tracking libraries.</li>
+    <li>We do not use the Advertising Identifier (IDFA) and do not request App Tracking Transparency permission.</li>
+    <li>We do not collect location, health, financial, or browsing data.</li>
+  </ul>
+
+  <h2>2. Your Documents and On-Device Processing</h2>
+  <p>Pages you capture or import are stored in Papercrisp's private app container on your device. Scanning, edge detection, perspective correction, enhancement, OCR, automatic titles and folders, local Ask answers, receipt parsing, and Print Again handwriting erase run entirely on your device using Apple frameworks and original Papercrisp code.</p>
+  <p>No document is uploaded to Papercrisp or any third party during these operations. iCloud sync is not enabled in version 1.0. You can delete a document at any time; deleted documents stay in Recently Deleted for 30 days and are then permanently removed from the device. Uninstalling the app removes all locally stored documents, settings, and local credits.</p>
+
+  <h2>3. Optional Cloud AI</h2>
+  <p>Cloud AI is never automatic. It runs only when you explicitly tap a cloud action such as <strong>Deep AI</strong> in Ask, <strong>Contract check</strong>, or <strong>Translate</strong>.</p>
+  <ul>
+    <li>For built-in cloud AI, Papercrisp sends the relevant recognized text or a single page image, your prompt, an anonymous device identifier generated on first launch (stored in Keychain), and purchase verification data (an Apple-signed App Store transaction JWS) to our Cloudflare Worker proxy. The Worker forwards the request to the AI model provider (currently Z.ai for GLM-5.3-Flash) and returns the result.</li>
+    <li>We do not store your document images or prompts on the Worker. The Worker keeps short-lived rate-limit counters and idempotency records needed to prevent abuse and duplicate charges.</li>
+    <li>AI model providers process requests under their own terms and privacy policies. Do not use cloud AI for content you are not permitted to send to a third-party AI provider.</li>
+    <li>When you bring your own API key (BYO), your key is stored in the iOS Keychain on this device only, and requests go directly from your device to the Base URL you entered. We never receive your BYO key or your BYO traffic.</li>
+  </ul>
+  <p>You can review every cloud request Papercrisp has made in <strong>Settings → Privacy Dashboard</strong>, including task, engine, model, token counts, credits, and result status. Local processing is never listed because it never leaves your device.</p>
+
+  <h2>4. Contact Support Feedback</h2>
+  <p>When you choose to submit the in-app Contact Support form (or email us), you provide your name, email address, a subject, and a message. The form also includes the app name “Papercrisp” so we know which app the message is about. We send this information to our feedback backend (hosted on Cloudflare) and use it only to respond to your feedback and improve the app. We do not sell it, use it for advertising, or add you to a marketing list. You may ask us to delete your feedback by emailing the address below.</p>
+
+  <h2>5. Purchases, Subscriptions, and AI Credits</h2>
+  <ul>
+    <li>All purchases are processed by Apple through the App Store. We do not receive or store your payment card details.</li>
+    <li>Entitlement status is read from StoreKit on your device. For cloud AI eligibility, an Apple-signed transaction JWS and an anonymous device identifier are sent to our Worker proxy for verification and rate limiting.</li>
+    <li>Trial credits, promo credits, and consumable credit pack balances are stored locally on your device.</li>
+    <li>Subscriptions can be managed or canceled in iOS Settings or your App Store account. Refunds are handled by Apple.</li>
+  </ul>
+
+  <h2>6. Data Retention and Security</h2>
+  <p>Documents remain on your device until you delete them or uninstall the app. Cloud AI requests are transient. Rate-limit records are short-lived. Feedback submissions are retained only as long as needed to handle your request and maintain reasonable support records. Files are written atomically with iOS file protection enabled where supported. BYO API keys use Keychain with `kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly`.</p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>Papercrisp is a general-purpose productivity tool and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has submitted feedback, contact us and we will delete it.</p>
+
+  <h2>8. Your Choices and Rights</h2>
+  <ul>
+    <li>Delete any document individually in the app, or empty Recently Deleted.</li>
+    <li>Clear cloud request history in Settings → Privacy Dashboard.</li>
+    <li>Remove a BYO API key at any time in Settings → AI Providers.</li>
+    <li>Uninstall the app to remove local data and local credits.</li>
+    <li>Email us to request access to or deletion of feedback you submitted.</li>
+  </ul>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>If we make material changes, we will update the “Last updated” date above and, where appropriate, provide notice in the app or on this page. Continued use after an update means you accept the revised policy.</p>
+
+  <div class="contact">
+    <h2 style="margin-top:0;">Contact</h2>
+    <p>Papercrisp is developed by He Zhou. Questions about privacy? Email <a href="mailto:iocompile67692@gmail.com">iocompile67692@gmail.com</a>.</p>
+  </div>
+
+  <footer>© 2026 Papercrisp · <a href="index.html">Home</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms of Use</a></footer>
+</div>
+</body>
+</html>

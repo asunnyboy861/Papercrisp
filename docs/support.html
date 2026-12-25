@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Papercrisp — Support</title>
+<style>
+  :root { --ink:#0E1116; --muted:#5B6470; --paper:#FAF9F6; --surface:#FFFFFF; --cobalt:#2563EB; --hairline:rgba(14,17,22,.08); }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--paper); line-height:1.65; }
+  a { color:var(--cobalt); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:840px; margin:0 auto; padding:0 22px 56px; }
+  header { padding:22px 0; display:flex; align-items:center; justify-content:space-between; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--ink); }
+  .brand-mark { width:32px; height:32px; border-radius:8px; background:var(--cobalt); color:#fff; display:grid; place-items:center; font-weight:800; }
+  .back { font-size:14px; font-weight:600; }
+  h1 { font-size:clamp(32px,5vw,44px); letter-spacing:-.035em; margin:26px 0 6px; }
+  .lead { color:var(--muted); font-size:17px; margin-bottom:22px; max-width:680px; }
+  .quick { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin:22px 0 30px; }
+  .quick a { display:block; background:var(--surface); border:1px solid var(--hairline); border-radius:18px; padding:18px; color:var(--ink); }
+  .quick a:hover { border-color:rgba(37,99,235,.35); text-decoration:none; }
+  .quick strong { display:block; font-size:16px; margin-bottom:2px; }
+  .quick span { color:var(--muted); font-size:14px; }
+  .card { background:var(--surface); border:1px solid var(--hairline); border-radius:20px; padding:20px 22px; margin-bottom:14px; }
+  h2 { font-size:22px; letter-spacing:-.02em; margin:30px 0 10px; }
+  h3 { font-size:17px; margin:0 0 6px; letter-spacing:-.01em; }
+  p, li { color:#27303b; font-size:16px; }
+  p { margin:6px 0; }
+  ul, ol { padding-left:20px; margin:8px 0; }
+  li { margin-bottom:6px; }
+  .faq { background:var(--surface); border:1px solid var(--hairline); border-radius:16px; padding:16px 18px; margin-bottom:10px; }
+  .faq p { margin:4px 0 0; }
+  .contact { background:var(--ink); color:#fff; border-radius:20px; padding:22px; margin-top:28px; }
+  .contact h2 { margin:0 0 4px; color:#fff; }
+  .contact p { color:rgba(255,255,255,.8); margin:4px 0 10px; }
+  .contact a { color:#fff; font-weight:700; text-decoration:underline; }
+  .pill { display:inline-block; font-size:12px; font-weight:800; letter-spacing:.03em; text-transform:uppercase; color:var(--cobalt); background:rgba(37,99,235,.1); padding:4px 9px; border-radius:999px; margin-bottom:8px; }
+  footer { color:var(--muted); font-size:13px; margin-top:30px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html"><span class="brand-mark">P</span>Papercrisp</a>
+    <a class="back" href="index.html">← Back to Papercrisp</a>
+  </header>
+
+  <h1>Support Center</h1>
+  <p class="lead">Papercrisp is built to work the moment you open it. Here are the answers to the questions we hear most, plus a direct line to a human.</p>
+
+  <div class="quick">
+    <a href="#getting-started"><strong>Getting started</strong><span>Scan, import, and find your documents</span></a>
+    <a href="#print-again"><strong>Print Again</strong><span>Erase handwriting and print a blank copy</span></a>
+    <a href="#receipts"><strong>Receipts</strong><span>Extract fields and export CSV/XLSX</span></a>
+    <a href="mailto:iocompile67692@gmail.com"><strong>Email support</strong><span>iocompile67692@gmail.com</span></a>
+  </div>
+
+  <h2 id="getting-started">Getting started</h2>
+  <div class="card">
+    <h3>Scan with the camera (iPhone)</h3>
+    <p>Open Papercrisp — the Scan tab is the first screen. Point at a page and hold steady. When the edge outline turns green, the shutter fires automatically. Pages keep adding to the same document until you tap the checkmark. Choose <strong>Docs</strong>, <strong>Receipts</strong>, or <strong>ID</strong> above the shutter depending on what you are scanning.</p>
+    <h3 style="margin-top:14px;">Import photos or a PDF</h3>
+    <p>Tap <strong>Import Photos</strong> (or the photo icon next to the shutter) to pick up to 20 photos. Tap <strong>Import PDF</strong> (document icon) to turn each PDF page into a scanned page. Both options are always available, including on Simulator or when camera access is off.</p>
+    <h3 style="margin-top:14px;">Find anything later</h3>
+    <p>The Library tab searches titles, recognized text, tags, folders, and summaries. Tap a folder chip to filter, tap the star to favorite, or long-press a card for Move, Merge, Share PDF, and Delete. Deleted documents stay in <strong>Settings → Recently Deleted</strong> for 30 days.</p>
+  </div>
+
+  <h2 id="print-again">Print Again (erase handwriting)</h2>
+  <div class="card">
+    <p>Open a document and tap <strong>Erase handwriting</strong>. Papercrisp removes blue, red, and pencil handwriting while protecting printed words and rules. Drag the <strong>More clean</strong> slider to the right if faint strokes remain; drag left to keep more of the page. Tap <strong>Save as blank copy</strong>, <strong>Print blank copy</strong>, or <strong>Share</strong>. Your original document is never changed.</p>
+    <p>Free accounts include 3 erased pages per month. Pro and Lifetime include unlimited Print Again. Print Again works best on worksheets, forms, and printed exercises; it is not designed to rebuild photos or artwork hidden under ink.</p>
+  </div>
+
+  <h2 id="receipts">Receipts to spreadsheet</h2>
+  <div class="card">
+    <p>Scan a receipt in <strong>Receipts</strong> mode, or open any receipt document and tap <strong>Receipts</strong>. Check the extracted merchant, date, total, tax, and category, then tap <strong>Export CSV</strong> or <strong>Export XLSX</strong>. Edits save automatically to the document.</p>
+    <p>Free includes one receipt per day as CSV. Pro adds unlimited receipts, batches of up to 25, and XLSX export. Every export can also be edited in Numbers or Excel.</p>
+  </div>
+
+  <h2>Ask, downloadable extras, and privacy</h2>
+  <div class="faq"><h3>How does Ask work?</h3><p>Ask answers from the documents in your selected scope and shows a citation chip for each source page. On-device answers are free. Turn on <strong>Deep AI</strong> for cloud reasoning; a single-document question costs 1 credit and a multi-document question costs 2 credits. Answers from cloud AI include an engine badge.</p></div>
+  <div class="faq"><h3>What are AI credits, and do they expire?</h3><p>Every new install gets 20 one-time cloud AI credits. Pro Monthly and Pro Yearly add 60 credits each month. Credit packs (100 / 400 / 1,000) never expire. Pro Lifetime includes on-device Pro tools and unlimited BYO API keys, but not monthly cloud AI credits; you can buy a pack if you want built-in cloud AI on Lifetime.</p></div>
+  <div class="faq"><h3>What is BYO API key?</h3><p>With Pro or Lifetime you can open <strong>Settings → AI Providers</strong>, choose GLM, OpenAI, Anthropic Claude, Google Gemini, DeepSeek, or a custom OpenAI-compatible endpoint, enter your key, save, and test the connection. Your key stays in the iOS Keychain on this device. Unlimited cloud tasks then use your own key.</p></div>
+  <div class="faq"><h3>Where is my data stored?</h3><p>On your device. There is no account, no tracking, and no third-party SDK. Cloud AI runs only when you explicitly tap a cloud action. See the <a href="privacy.html">Privacy Policy</a> and <a href="privacy.html">Privacy Dashboard</a> for details.</p></div>
+  <div class="faq"><h3>Can I use Papercrisp on iPad?</h3><p>Yes. The same app adapts to iPad, including landscape orientation and larger previews. Files you share or export are available in the Files app and share sheet.</p></div>
+
+  <h2>Subscription &amp; billing FAQ</h2>
+  <div class="faq"><h3>How do I manage or cancel my subscription?</h3>
+    <ol>
+      <li>Open iPhone or iPad <strong>Settings</strong> → tap your name → <strong>Subscriptions</strong>.</li>
+      <li>Find <strong>Papercrisp</strong> and tap it.</li>
+      <li>Choose <strong>Cancel Subscription</strong> or change your plan.</li>
+    </ol>
+    <p>You can also open <strong>Papercrisp → Settings → Subscription → Manage Subscription</strong>, or visit <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a>. You keep Pro access until the end of the current billing period.</p>
+  </div>
+  <div class="faq"><h3>How do I restore my purchases?</h3><p>Open <strong>Papercrisp → Settings → Subscription → Restore Purchases</strong>, or tap Restore Purchases on the paywall. Restore works for subscriptions and Lifetime; consumable credit packs are not restorable by Apple's rules.</p></div>
+  <div class="faq"><h3>What is the difference between Monthly, Yearly, and Lifetime?</h3><p>Monthly ($3.99/month) and Yearly ($19.99/year, best value) include unlimited Print Again, unlimited receipts with batch up to 25 and XLSX, BYO API keys, and 60 cloud AI credits every month. Lifetime ($49.99 one-time) includes all on-device Pro tools and BYO API keys forever, but does not include monthly cloud credits. Free scan, OCR, and searchable PDF export are always free.</p></div>
+  <div class="faq"><h3>How do refunds work?</h3><p>All purchases are processed by Apple. Refund requests are handled by Apple Support at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. If something is not working, email us first — we will try to make it right.</p></div>
+
+  <h2>Contact &amp; feedback</h2>
+  <div class="card">
+    <p><strong>In the app:</strong> Settings → Contact Support. Pick a subject, enter your name, email, and message, then tap Send feedback. We read every message.</p>
+    <p><strong>By email:</strong> <a href="mailto:iocompile67692@gmail.com">iocompile67692@gmail.com</a>. We usually reply within 1–2 business days. Please include your device model and iOS version if you are reporting a bug.</p>
+  </div>
+
+  <div class="contact">
+    <h2>Still stuck? We're here.</h2>
+    <p>Tell us what you were trying to scan and what happened. Screenshots or a short description help us reproduce it quickly.</p>
+    <a href="mailto:iocompile67692@gmail.com">Email iocompile67692@gmail.com</a>
+  </div>
+
+  <footer>© 2026 Papercrisp · <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer>
+</div>
+</body>
+</html>
