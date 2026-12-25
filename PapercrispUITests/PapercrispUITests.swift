@@ -44,7 +44,10 @@ final class PapercrispUITests: XCTestCase {
         let target = photos.element(boundBy: index)
         XCTAssertTrue(target.waitForExistence(timeout: 5), "Photo at index \(index) missing")
         target.tap()
-        let doneButton = app.buttons["Done"].firstMatch
+        var doneButton = app.buttons["Done"].firstMatch
+        if !doneButton.waitForExistence(timeout: 6) {
+            doneButton = app.buttons["Add"].firstMatch
+        }
         XCTAssertTrue(doneButton.waitForExistence(timeout: 6), "Picker Done button missing")
         let enabled = NSPredicate(format: "isEnabled == true")
         let expectation = XCTNSPredicateExpectation(predicate: enabled, object: doneButton)
