@@ -52,26 +52,25 @@
 
   <h2>2. Your Documents and On-Device Processing</h2>
   <p>Pages you capture or import are stored in Papercrisp's private app container on your device. Scanning, edge detection, perspective correction, enhancement, OCR, automatic titles and folders, local Ask answers, receipt parsing, and Print Again handwriting erase run entirely on your device using Apple frameworks and original Papercrisp code.</p>
-  <p>No document is uploaded to Papercrisp or any third party during these operations. iCloud sync is not enabled in version 1.0. You can delete a document at any time; deleted documents stay in Recently Deleted for 30 days and are then permanently removed from the device. Uninstalling the app removes all locally stored documents, settings, and local credits.</p>
+  <p>No document is uploaded to Papercrisp or any third party during these operations. iCloud sync is not enabled in version 1.0. You can delete a document at any time; deleted documents stay in Recently Deleted for 30 days and are then permanently removed from the device. Uninstalling the app removes all locally stored documents and settings.</p>
 
   <h2>3. Optional Cloud AI</h2>
   <p>Cloud AI is never automatic. It runs only when you explicitly tap a cloud action such as <strong>Deep AI</strong> in Ask, <strong>Contract check</strong>, or <strong>Translate</strong>.</p>
   <ul>
     <li>For built-in cloud AI, Papercrisp sends the relevant recognized text or a single page image, your prompt, an anonymous device identifier generated on first launch (stored in Keychain), and purchase verification data (an Apple-signed App Store transaction JWS) to our Cloudflare Worker proxy. The Worker forwards the request to the AI model provider (currently Z.ai for GLM-5.3-Flash) and returns the result.</li>
-    <li>We do not store your document images or prompts on the Worker. The Worker keeps short-lived rate-limit counters and idempotency records needed to prevent abuse and duplicate charges.</li>
+    <li>We do not store your document images or prompts on the Worker. The Worker keeps short-lived rate-limit counters needed to prevent abuse.</li>
     <li>AI model providers process requests under their own terms and privacy policies. Do not use cloud AI for content you are not permitted to send to a third-party AI provider.</li>
     <li>When you bring your own API key (BYO), your key is stored in the iOS Keychain on this device only, and requests go directly from your device to the Base URL you entered. We never receive your BYO key or your BYO traffic.</li>
   </ul>
-  <p>You can review every cloud request Papercrisp has made in <strong>Settings → Privacy Dashboard</strong>, including task, engine, model, token counts, credits, and result status. Local processing is never listed because it never leaves your device.</p>
+  <p>You can review every cloud request Papercrisp has made in <strong>Settings → Privacy Dashboard</strong>, including task, engine, model, token counts, and result status. Local processing is never listed because it never leaves your device.</p>
 
   <h2>4. Contact Support Feedback</h2>
   <p>When you choose to submit the in-app Contact Support form (or email us), you provide your name, email address, a subject, and a message. The form also includes the app name “Papercrisp” so we know which app the message is about. We send this information to our feedback backend (hosted on Cloudflare) and use it only to respond to your feedback and improve the app. We do not sell it, use it for advertising, or add you to a marketing list. You may ask us to delete your feedback by emailing the address below.</p>
 
-  <h2>5. Purchases, Subscriptions, and AI Credits</h2>
+  <h2>5. Purchases and Subscriptions</h2>
   <ul>
     <li>All purchases are processed by Apple through the App Store. We do not receive or store your payment card details.</li>
     <li>Entitlement status is read from StoreKit on your device. For cloud AI eligibility, an Apple-signed transaction JWS and an anonymous device identifier are sent to our Worker proxy for verification and rate limiting.</li>
-    <li>Trial credits, promo credits, and consumable credit pack balances are stored locally on your device.</li>
     <li>Subscriptions can be managed or canceled in iOS Settings or your App Store account. Refunds are handled by Apple.</li>
   </ul>
 
@@ -86,7 +85,7 @@
     <li>Delete any document individually in the app, or empty Recently Deleted.</li>
     <li>Clear cloud request history in Settings → Privacy Dashboard.</li>
     <li>Remove a BYO API key at any time in Settings → AI Providers.</li>
-    <li>Uninstall the app to remove local data and local credits.</li>
+    <li>Uninstall the app to remove local data.</li>
     <li>Email us to request access to or deletion of feedback you submitted.</li>
   </ul>
 
